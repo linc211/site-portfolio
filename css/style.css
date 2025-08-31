@@ -1,0 +1,114 @@
+/* Limpar Formatações */
+* {
+    padding: 0;
+    margin: 0;
+}
+
+/* Geral */
+body{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-color: rgb(180, 180, 180);
+    font-size: 19px;
+}
+
+h2, h3, h4{
+    margin: 10px 0 20px 20px;
+    clear: both;
+}
+
+a:link, a:visited{
+    text-decoration: none;
+    color: rgb(66, 159, 221);
+}
+
+/* Título */
+
+#header{
+    background-color: rgb(66, 159, 221);
+    color: white;
+    padding: 50px;
+}
+
+#header a:link, #header a:visited{
+    color: white;
+    padding: 4px;
+    border: solid white;
+    border-radius: 5px;
+}
+#header a:hover{
+    background-color: white;
+    color: rgb(66, 159, 221);
+}
+
+#titleSpotlight{
+    display: block;
+    text-align: center;
+    font-size: 60px;
+    text-decoration: underline;
+}
+
+#menu{
+    margin-top: 20px;
+    text-align: center;
+    font-size: 18px;
+}
+
+/* Corpo */
+
+img{
+    width: 400px;
+}
+
+ol{
+    float: left;
+    margin-left: 10px;
+}
+
+ul{
+    margin: 0 20px 20px;
+}
+
+
+#description{
+    width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: white;
+    text-align: justify;
+    border-radius: 20px;
+}
+
+.notation{
+    color: darkgreen;
+}
+
+/* Pé */
+
+#footnote{
+    clear: both;
+    width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 20px;
+    text-align: center;
+}
+
+/* Sobre mim */
+
+#imgSobre{
+    float: right;
+    width: 200px;
+    margin: 0 100px;
+    border: 2px solid;
+}
+
+/* Contato */
+
+textarea{
+    resize: none;
+}
+
+.notImplemented{
+    margin-left: 750px;
+}
